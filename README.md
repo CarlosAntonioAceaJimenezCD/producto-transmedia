@@ -1,0 +1,43 @@
+# Producto transmedia — Burbuja de la IA, ahorro y concentración geoeconómica
+
+Proyecto de la asignatura **Comunicación en Ciencia de Datos** (Universidad de La Habana, 2026).
+
+## Consigna
+
+La tarea original está en [`consigna/ejercicio_un_hallazgo_un_mundo_transmedia_aula.pdf`](consigna/ejercicio_un_hallazgo_un_mundo_transmedia_aula.pdf): diseñar un sistema de **tres piezas autónomas** a partir de una ficha del mundo, con una hoja por equipo. **No hay que producir las piezas: se diseñan en papel.**
+
+## Decisión de contenido
+
+Medios elegidos: **Audiovisual** (video explicativo de 2–3 min), **Audio** (pódcast de datos de 5 min), **Distribución** (hilo social de cinco mensajes) y **Sistema** (coordinación de las tres). El menú completo de medios evaluado está en `documentos/MEDIOS_POSIBLES.md`.
+
+## Estructura
+
+| Ruta | Contenido |
+|---|---|
+| `consigna/` | PDF original de la tarea |
+| `documentos/HOJA_DE_ENTREGA.md` | Hoja del equipo: mundo, dato canónico, tres fichas, mapa y controles |
+| `documentos/ESTADO_DEL_ARTE.md` | Estado del arte v2, reorientado a las tres piezas (D1–D5 como capas de evidencia) |
+| `documentos/MEDIOS_POSIBLES.md` | Tipología completa de medios y criterios de elección |
+| `documentos/OPINIONES_EXPERTOS.md` | Declaraciones fechadas de Burry, Dalio, Marks, Wood, Huang y otros |
+| `documentos/CIENCIA_DE_DATOS.md` | Diccionario de variables, métricas y métodos reproducibles |
+| `documentos/LITERATURA_CIENTIFICA.md` | Literatura académica seleccionada por rigor |
+| `REPARTO_DE_TRABAJO.md` | Roles de los cuatro integrantes y entregables |
+| `fuentes/` | Nueve fuentes primarias archivadas con procedencia (BCE, FMI, BIS, FSB, AIE, NBER) |
+| `mercados/` | Monitor reproducible con datos públicos de FRED |
+| `versiones/` | Plan SOTA y versión 1 del informe (trazabilidad) |
+
+## Dato canónico
+
+**5,5 billones de USD** de gasto de capital acumulado de grandes tecnológicas EE. UU. **proyectado hasta 2030**. Fuente: BCE, *Financial Stability Review*, noviembre 2026, Box 3. Etiqueta obligatoria: **proyectado**.
+
+## Reproducir el monitor
+
+```bash
+python3 mercados/monitor.py 2026-12-06
+```
+
+Descarga series públicas de FRED (S&P 500, Nasdaq, VIX, rendimiento del 10 años y spreads IG/HY), calcula retornos, concentración, correlaciones y drawdowns, y escribe un informe Markdown y un CSV. Uso académico/descriptivo; **no es asesoramiento financiero**.
+
+## Seguridad
+
+No incluir tokens, credenciales ni datos personales en este repositorio. Si una credencial se expone, revocarla y generar una nueva.
