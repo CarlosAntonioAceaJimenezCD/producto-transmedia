@@ -23,6 +23,7 @@ Medios elegidos: **Audiovisual** (video explicativo de 2–3 min), **Audio** (p�
 | `documentos/GUIA_PARA_GUIONES.md` | Guía de guiones: Parte 1 (video) y Parte 2 (short de 60 s extraído) |
 | `documentos/DECISION_PRODUCCION_VIDEO.md` | Decisión de producción del video: estilo, formato y controles |
 | `documentos/KIT_DATOS_GUION.md` | Todos los datos verificados para escribir el guion (el texto lo escribe el autor) |
+| `documentos/DATOS_PARA_GUION_SENCILLO.md` | Los mismos datos, contados sin palabras técnicas |
 | `documentos/REPOS_GENERACION_VIDEO_IA.md` | Repos de GitHub para generación de video con IA y animación programática |
 | `documentos/GUIA_PARA_GUIONES.md` | Guía de diseño de guiones — Parte 1: video |
 | `documentos/PIEZA_1_VIDEO_GUION.md` | Guion y storyboard del video (borrador) |
