@@ -1,6 +1,6 @@
 # Producto transmedia — Burbuja de la IA, ahorro y concentración geoeconómica
 
-Proyecto de la asignatura **Comunicación en Ciencia de Datos** (Universidad de La Habana, 2026).
+Proyecto de la asignatura **Comunicación en Ciencia de Datos** (Universidad de La Habana, 2026). Autor: **Carlos Antonio Acea Jimenez**. Trabajo individual.
 
 ## Consigna
 
@@ -16,6 +16,8 @@ Medios elegidos: **Audiovisual** (video explicativo de 2–3 min), **Audio** (p�
 |---|---|
 | `consigna/` | PDF original de la tarea |
 | `documentos/HOJA_DE_ENTREGA.md` | Hoja individual: mundo, dato canónico, tres fichas, mapa y controles |
+| `documentos/GUIA_PARA_GUIONES.md` | Guía de diseño de guiones — Parte 1: video |
+| `documentos/PIEZA_1_VIDEO_GUION.md` | Guion y storyboard del video (borrador) |
 | `documentos/ESTADO_DEL_ARTE.md` | Estado del arte v2, reorientado a las tres piezas (D1–D5 como capas de evidencia) |
 | `documentos/MEDIOS_POSIBLES.md` | Tipología completa de medios y criterios de elección |
 | `documentos/OPINIONES_EXPERTOS.md` | Declaraciones fechadas de Burry, Dalio, Marks, Wood, Huang y otros |

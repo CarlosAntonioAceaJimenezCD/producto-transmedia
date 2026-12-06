@@ -1,6 +1,6 @@
 # Plan de trabajo individual
 
-**Nombre:** ____________________________________
+**Nombre:** Carlos Antonio Acea Jimenez
 
 > La consigna original prevé equipos de cuatro («Equipos: 4» y «una pieza por persona»). Este trabajo se realiza **individualmente**: una sola persona diseña el mundo y las tres piezas, y expone. Conviene confirmar esta modalidad con el docente.
 

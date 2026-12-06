@@ -2,7 +2,7 @@
 
 ## Un hallazgo, un mundo transmedia — Producto: *La apuesta de la IA y el ahorro de todos*
 
-**Nombre:** ____________________________________  **Materiales:** papel, lápiz y pizarra  **Producto:** una hoja de trabajo individual
+**Nombre:** Carlos Antonio Acea Jimenez  **Materiales:** papel, lápiz y pizarra  **Producto:** una hoja de trabajo individual
 
 **Medios elegidos:** Audiovisual (video explicativo) · Audio (pódcast de datos) · Distribución (hilo social) · Sistema (coordinación)
 
