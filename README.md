@@ -19,6 +19,9 @@ Medios elegidos: **Audiovisual** (video explicativo de 2–3 min), **Audio** (p�
 | `documentos/INVESTIGACION_VIDEOS_PLATAFORMAS.md` | Investigación de productos similares en YouTube, Instagram, Facebook y X |
 | `documentos/BANCOS_Y_DATOS_SIN_TECNICISMOS.md` | Bancos, porcentajes verificables y glosario en lenguaje corriente |
 | `documentos/EMPLEO_Y_ECONOMIA_IA.md` | Empleo, ramificación de data centers, economistas y auditoría con Sherlock |
+| `documentos/FONDOS_IA_PORCENTAJES.md` | Fondos temáticos y porcentajes verificables de exposición a IA |
+| `documentos/GUIA_PARA_GUIONES.md` | Guía de guiones: Parte 1 (video) y Parte 2 (short de 60 s extraído) |
+| `documentos/DECISION_PRODUCCION_VIDEO.md` | Decisión de producción del video: estilo, formato y controles |
 | `documentos/GUIA_PARA_GUIONES.md` | Guía de diseño de guiones — Parte 1: video |
 | `documentos/PIEZA_1_VIDEO_GUION.md` | Guion y storyboard del video (borrador) |
 | `documentos/ESTADO_DEL_ARTE.md` | Estado del arte v2, reorientado a las tres piezas (D1–D5 como capas de evidencia) |
