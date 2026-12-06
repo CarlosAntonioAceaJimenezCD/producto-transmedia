@@ -1,3 +1,5 @@
+> **Borrador de referencia, no el guion definitivo.** El texto lo escribe Carlos Antonio Acea Jimenez. Duración vigente: **5:00 en seis bloques** (ver `DECISION_PRODUCCION_VIDEO.md`); los tiempos de abajo corresponden al borrador inicial de 2:45.
+
 # Pieza 1 — Video explicativo (diseño en papel)
 
 **Autor:** Carlos Antonio Acea Jimenez · **Medio:** Audiovisual · **Duración:** 2 min 45 s

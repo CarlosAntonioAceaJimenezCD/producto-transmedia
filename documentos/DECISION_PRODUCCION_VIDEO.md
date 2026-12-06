@@ -6,7 +6,7 @@
 
 ## 1. Decisión principal
 
-**Video explicativo de motion graphics (gráficos en movimiento), 2:45, 16:9, sin rostro, con voz en off en español y subtítulos quemados.**
+**Video explicativo de motion graphics (gráficos en movimiento), 5:00, 16:9, sin rostro, con voz en off en español y subtítulos quemados.**
 
 No se elige *talking head* (cámara y presencia), ni documental con entrevistas (coste y derechos), ni scrollytelling (no es video), ni pantalla de notebook (ilegible para público general). El estilo de gráficos animados permite poner la cifra, la fuente y el límite en el mismo fotograma, que es justamente el diferenciador del producto.
 
@@ -14,11 +14,11 @@ No se elige *talking head* (cámara y presencia), ni documental con entrevistas 
 
 | Elemento | Decisión |
 |---|---|
-| Duración | **2:45** (165 s), cuatro escenas de 35/45/50/30 s |
+| Duración | **5:00** (300 s), seis bloques: 0:35 / 0:45 / 0:50 / 0:45 / 0:60 / 0:65 s |
 | Formato | 16:9 horizontal, 1080p si se produce |
 | Estilo | Fondo oscuro, tipografía grande, una idea por fotograma, gráficos animados simples |
 | Modo | Palabra (voz en off) + imagen (gráficos) + texto en pantalla |
-| Voz | Español, ~125 palabras/minuto, ~320 palabras totales, tono explicativo (no alarmista) |
+| Voz | Español, ~125 palabras/minuto, ~625 palabras totales, tono explicativo (no alarmista) |
 | Subtítulos | Quemados, contraste alto, alineados con la voz |
 | Fuente | En pantalla en cada cifra; formato «BCE, FSR nov 2026, Box 3» |
 | Etiqueta | «PROYECTADO hasta 2030» junto al 5,5 billones, siempre |
@@ -27,12 +27,14 @@ No se elige *talking head* (cámara y presencia), ni documental con entrevistas 
 | Miniatura | Número «5,5 B» + etiqueta «PROYECTADO» + rostro ninguno |
 | Accesibilidad | Subtítulos, transcripción y lenguaje claro |
 
-## 3. Guion de las cuatro escenas (ya definido, se confirma aquí)
+## 3. Estructura de los seis bloques (el texto definitivo lo escribe el autor)
 
-1. **0:00–0:35** — Dato canónico en pantalla con la etiqueta «proyectado» y la fuente.
-2. **0:35–1:20** — De la caja a la deuda: 35 % → 16 % y ~600 000 M USD de deuda ligada a IA.
-3. **1:20–2:10** — Concentración: siete emisores, 16–26 % de renta variable de no bancos, chips y electricidad; una frase de analogía histórica (puntocom / ferrocarril).
-4. **2:10–2:45** — Pregunta abierta «si no rinde, ¿quién paga?» + límite (escenarios, no predicción) + enlace al pódcast.
+1. **0:00–0:35** — Gancho: dato canónico con etiqueta «proyectado» y fuente.
+2. **0:35–1:20** — Mecanismo: de la caja a la deuda (35 % → 16 %; ~600 000 M USD).
+3. **1:20–2:10** — Concentración: siete emisores, chips, electricidad, analogía histórica.
+4. **2:10–2:55** — Llegada al ahorro: 16–26 % de fondos y pensiones.
+5. **2:55–3:55** — Ramificación: empleo en construcción y competencia por trabajadores.
+6. **3:55–5:00** — Cierre: pregunta, límite (escenarios, no predicción), fuente y enlace al pódcast.
 
 ## 4. Gráficos elegidos (según la `tabla_graficos.md` del curso)
 
@@ -55,15 +57,15 @@ Se descarta la tabla y el gráfico de pie: no aportan aquí.
 
 ## 6. Controles antes de cerrar el diseño
 
-- [ ] 2:45 exactos; cuatro escenas con tiempos.
-- [ ] ~320 palabras de voz en off (125 ppm).
+- [ ] 5:00 exactos; seis bloques con tiempos.
+- [ ] ~625 palabras de voz en off (125 ppm).
 - [ ] «Proyectado» junto al dato canónico en la escena 1.
 - [ ] Fuente visible en cada cifra.
 - [ ] La voz no lee lo que ya está en pantalla (complementariedad, §2.9).
 - [ ] Texto cerca de la imagen que explica (contigüidad).
 - [ ] Sin predicciones fechadas ni «va a estallar».
 - [ ] Subtítulos y transcripción previstos.
-- [ ] El short de 60 s se extrae de este video (0:00–0:15, 1:20–1:38, 2:12–2:39), sin datos nuevos.
+- [ ] El short de 60 s se extrae de este video (gancho, dato del ahorro y cierre), sin datos nuevos.
 
 ## 7. Coherencia con el sistema transmedia
 

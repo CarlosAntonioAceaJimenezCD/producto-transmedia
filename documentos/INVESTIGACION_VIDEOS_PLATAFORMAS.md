@@ -49,11 +49,11 @@
 
 ### 1.3 Patrones del medio
 
-- **Duración**: el explicatedor rápido de Fireship (5:25) es la excepción; la mayoría de los videos influyentes dura 12–32 min, con entrevistas de 44–67 min. Nuestro video de **2:45 es la mitad de corto que el competidor más breve**: exige densidad máxima.
+- **Duración**: el explicador rápido de Fireship (5:25, 2,7 M vistas) demuestra que **5 minutos** bastan para un dato explicado bien; la mayoría de los videos influyentes dura 12–32 min, con entrevistas de 44–67 min. Nuestro video de **5:00** se alinea con ese formato probado sin caer en el documental largo.
 - **Títulos**: interrogantes y amenaza («Did the AI bubble just pop?», «Is about to pop…», «On the verge of collapse»). El título neutrón «La apuesta de la IA y el ahorro de todos» no compite en distribución, pero sí en rigor.
 - **Formato ganador**: número en pantalla + metáfora (plátanos) + analogía histórica (ferrocarril, puntocom) + escenario concrete. Nosotros ya tenemos número y analogía; nos falta hacer explícita la analogía histórica en el guion.
 - **Accesibilidad**: ninguna descripción revisada menciona subtítulos o transcripción. Nuestro video los prevé: diferenciador.
-- **Idioma**: el contenido en español existe y es popular (Los Ecomonos, BaityLive, midudev), pero es mayormente entretenimiento o divulgación ligera. Un explicador de 2:45 con fuentes institucionales cubre un hueco.
+- **Idioma**: el contenido en español existe y es popular (Los Ecomonos, BaityLive, midudev), pero es mayormente entretenimiento o divulgación ligera. Un explicador de 5:00 con fuentes institucionales cubre un hueco.
 
 ---
 
@@ -149,7 +149,7 @@ Cinco narrativas dominantes:
 |---|---|
 | Título | «¿Quién paga si la IA no rinde?» o «5,5 billones: la apuesta que ya está en tu pensión» (pregunta, no predicción). |
 | Gancho (3 s) | Número grande + etiqueta «PROYECTADO» + fuente BCE visible. |
-| Duración | 2:45 válido solo si cada escena va a ~120–130 palabras/min; Fireship demuestra que 5:25 basta para 2,7 M vistas. |
+| Duración | **5:00** (300 s, seis bloques); Fireship demuestra que 5:25 basta para 2,7 M vistas. |
 | Analogía | Añadir una frase de analogía histórica (puntocom/ferrocarril) en la escena 3: es el recurso más repetido y más eficaz. |
 | Cierre | Usar la pregunta de la narrativa 5: «si revienta, ¿quién se queda con la infraestructura y quién paga las pérdidas?». |
 | Diferenciador | «Escenarios, no predicción» + cifras etiquetadas + fuente en pantalla + subtítulos y transcripción. |

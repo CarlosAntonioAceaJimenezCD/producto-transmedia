@@ -27,19 +27,21 @@ Si la respuesta a la pregunta 2 empieza con «explica lo mismo que…», el medi
 | **Accesibilidad** | Subtítulos, transcripción, contraste, lenguaje claro. |
 | **Adecuación al uso** | Un video se ve, no se lee: evitar el *slideument* (diapositivas densas que sirven para circular pero no para presentar). |
 | **Fuente visible** | Toda cifra lleva su fuente en pantalla, en el mismo fotograma. |
-| **Ritmo** | 120–130 palabras por minuto de voz en off. 2:45 ≈ **330 palabras**. |
+| **Ritmo** | 120–130 palabras por minuto de voz en off. 5:00 ≈ **625 palabras**. |
 
-## 3. Arco en cuatro escenas (presupuesto de tiempo)
+## 3. Arco en seis bloques (presupuesto de tiempo)
 
 | Escena | Función | Tiempo | Palabras de voz |
 |---|---|---:|---:|
 | 1 | Gancho con el dato canónico **etiquetado como proyección** | 0:35 | ~70 |
-| 2 | Mecanismo: de la caja a la deuda | 0:45 | ~90 |
-| 3 | Concentración y llegada al ahorro | 0:50 | ~100 |
-| 4 | Pregunta abierta + enlace a la pieza 2 | 0:30 | ~60 |
-| **Total** | | **2:45** | **~320** |
+| 2 | Mecanismo: de la caja a la deuda | 0:45 | ~95 |
+| 3 | Concentración: siete emisores, chips y electricidad | 0:50 | ~105 |
+| 4 | Llegada al ahorro: 16–26 % de fondos y pensiones | 0:45 | ~95 |
+| 5 | Ramificación: empleo y competencia por trabajadores | 0:60 | ~125 |
+| 6 | Cierre: pregunta, límite, fuente y enlace | 0:65 | ~135 |
+| **Total** | | **5:00** | **~625** |
 
-**Aviso sobre el borrador actual:** `PIEZA_1_VIDEO_GUION.md` tiene unas 60 palabras de voz en off. Está bien como **estructura**, pero para 2:45 faltan unas 260 palabras: hay que expandir la voz sin añadir cifras nuevas.
+**Nota de autoría:** el texto definitivo lo escribe Carlos Antonio Acea Jimenez. `PIEZA_1_VIDEO_GUION.md` es solo una referencia de estructura (unas 60 palabras), no el guion final.
 
 ## 4. Plantilla de ficha de escena (copiar y rellenar)
 
@@ -84,7 +86,7 @@ No hace falta dibujar bien: la consigna pide diseño, no producción.
 
 - [ ] Las tres decisiones iniciales están respondidas por escrito.
 - [ ] Cuatro escenas con tiempos que suman ≤ 3 min.
-- [ ] ~120–130 palabras por minuto (≈320 en total).
+- [ ] ~120–130 palabras por minuto (≈625 en total).
 - [ ] «Proyectado» aparece con el dato canónico.
 - [ ] La fuente está en el mismo fotograma que cada cifra.
 - [ ] La voz NO repite el texto en pantalla.
@@ -95,7 +97,7 @@ No hace falta dibujar bien: la consigna pide diseño, no producción.
 
 ## 8. Siguiente paso
 
-Con esta plantilla, el borrador `PIEZA_1_VIDEO_GUION.md` está listo para expandirse a ~320 palabras y convertirse en guion cerrado. Después se aplicará la misma guía adaptada al audio y al hilo.
+Con esta plantilla, Carlos escribe su guion de ~625 palabras. Después se aplicará la misma guía adaptada al pódcast y al hilo.
 
 ---
 
@@ -107,18 +109,18 @@ Con esta plantilla, el borrador `PIEZA_1_VIDEO_GUION.md` está listo para expand
 
 - El short **no explica: avisa y dirige** al video completo (compendio §2.7). Su función es ganar audiencia, no contar todo.
 - En la competencia, los formatos cortos que funcionaron tienen **una sola idea**: *"AI bubble will pop……any day now"* (1:33, 813 453 vistas) y el video de AP (1:38, 373 267 vistas). Fireship tarda 5:25 para 2,7 M, pero no es un short vertical.
-- El video maestro ya tiene ~320 palabras para 2:45; en 60 s caben ~120–130. **Se recorta, no se reescribe**.
+- El video maestro tendrá ~625 palabras para 5:00; en 60 s caben ~120–130. **Se recorta, no se reescribe**.
 - Es el formato que admite el mismo número y la misma fuente sin perder el matiz «proyectado».
 
 ### Plan de extracción (sin datos nuevos)
 
 | Tiempo en el short | Fragmento del video maestro | Contenido |
 |---|---|---|
-| 0:00–0:15 | Escena 1 (0:00–0:15) | 5,5 billones + etiqueta «PROYECTADO» + fuente BCE en pantalla |
-| 0:15–0:33 | Escena 3 (1:20–1:38) | 16–26 % de renta variable de fondos y pensiones en tecnología/IA |
-| 0:33–1:00 | Escena 4 (2:12–2:39) | «Si no rinde, ¿quién paga?» + límite (escenarios, no predicción) + fuente y enlace al video completo |
+| 0:00–0:15 | Bloque 1 | Número + etiqueta «PROYECTADO» + fuente BCE en pantalla |
+| 0:15–0:33 | Bloque 4 | 16–26 % de renta variable de fondos y pensiones en tecnología/IA |
+| 0:33–1:00 | Bloque 6 | «Si no rinde, ¿quién paga?» + límite (escenarios, no predicción) + fuente y enlace |
 
-**Se descarta del short**: la escena 2 (caja/activos y deuda) y el mapa de concentración. Están en el video de 2:45; meterlos aquí sería redundancia con la pieza 1.
+**Se descarta del short**: la escena 2 (caja/activos y deuda) y el mapa de concentración. Están en el video de 5:00; meterlos aquí sería redundancia con la pieza 1.
 
 ### Reglas de la versión vertical
 
@@ -126,7 +128,7 @@ Con esta plantilla, el borrador `PIEZA_1_VIDEO_GUION.md` está listo para expand
 - Subtítulos quemados (sin depender del audio activado).
 - La fuente aparece en pantalla al menos en el primer y último fragmento.
 - Cero cifras nuevas, cero predicciones fechadas, cero «va a estallar».
-- CTA final: «Video completo: 2:45» + enlace.
+- CTA final: «Video completo: 5:00» + enlace.
 
 ### Controles
 

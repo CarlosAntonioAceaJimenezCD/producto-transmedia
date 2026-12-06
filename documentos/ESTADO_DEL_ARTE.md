@@ -161,7 +161,7 @@ Los tres polos no se excluyen: describen el mismo sistema desde ángulos distint
 1. `0:00–0:35` El dato canónico en pantalla, con la etiqueta «proyectado hasta 2030» y la fuente visible ^[2](#ref-2)^.
 2. `0:35–1:20` De la caja a la deuda: ratio caja/activos de hyperscalers 35 % (2018) → 16 % (2026); ~600 000 M de emisión ligada a IA ^[8](#ref-8)^.
 3. `1:20–2:10` Concentración: siete emisores, 16–26 % de renta variable de no bancos, dependencia de TSMC/ASML y electricidad ^[2](#ref-2)^ ^[1](#ref-1)^.
-4. `2:10–2:45` La pregunta abierta y el aviso al pódcast: «el número no dice quién paga».
+4. `3:55–5:00` La pregunta abierta y el aviso al pódcast: «el número no dice quién paga».
 
 **Acción:** comprender el mecanismo y saber qué preguntar. **Fuente en la pieza:** BCE nov 2026 + memo de Marks. **Riesgo:** guion débil, duración excesiva, falta de subtítulos.
 
@@ -177,7 +177,7 @@ Los tres polos no se excluyen: describen el mismo sistema desde ángulos distint
 - `0:00` Gancho: una pensión, no un índice.
 - `0:45` Marks: «disproportionate reliance on a single sector…» ^[8](#ref-8)^.
 - `1:45` El dato del BCE: 16–26 % de carteras de no bancos ^[2](#ref-2)^.
-- `2:45` Tres voces en conflicto: Dalio —«wealth is not the same as money»—, Wood —«I do not believe AI is in a bubble»— y Huang —«incredibly profitable»—, con el conflicto de interés de cada uno declarado ^[9](#ref-9)^.
+- `2:45 del pódcast` Tres voces en conflicto: Dalio —«wealth is not the same as money»—, Wood —«I do not believe AI is in a bubble»— y Huang —«incredibly profitable»—, con el conflicto de interés de cada uno declarado ^[9](#ref-9)^.
 - `3:45` Caso real: Situational Awareness, de ~45 000 a ~10 000 M USD, venta con ~10 % de descuento ^[2](#ref-2)^.
 - `4:40` La pregunta abierta y la fuente.
 

@@ -44,7 +44,7 @@ En 2026 la inversión en IA sostiene el crecimiento global, pero las valoracione
 
 **Fuente:** BCE nov 2026 (Box 3, §4.1) y Howard Marks, *A Layman Thinks About AI* (11 nov 2026).
 
-**Short (extraído del video): 60 s en vertical 9:16** — fragmentos 0:00–0:15, 1:20–1:38 y 2:12–2:39 del video maestro. Sin datos nuevos. Ver `GUIA_PARA_GUIONES.md`, Parte 2.
+**Video maestro: 5:00. Short extraído: 60 s en vertical 9:16** — tres bloques del video (gancho, dato del ahorro y cierre). Sin datos nuevos. Ver `GUIA_PARA_GUIONES.md`, Parte 2.
 
 ---
 
