@@ -67,7 +67,7 @@ Un mismo medio admite varios formatos; un mismo modo aparece en varios medios. L
 
 | Medio y formato | Modo | Soporte | Aporte único posible | Dimensión | Riesgo |
 |---|---|---|---|---|---|
-| **Presentación en vivo** (2.1) | Palabra + imagen + gesto | Sala / pantalla | Defender la conclusión ante el equipo y ajustar el detalle en tiempo real | Todas | Depender del orador; diapositivas densas |
+| **Presentación en vivo** (2.1) | Palabra + imagen + gesto | Sala / pantalla | Defender la conclusión ante el docente y ajustar el detalle en tiempo real | Todas | Depender del orador; diapositivas densas |
 | **Pitch** (2.9) | Palabra + síntesis | Escenario | 3 minutos para decidir: qué pieza sobra y cuál falta | D5 | Simplificación excesiva |
 | **Taller / mesa de trabajo** (adaptación de 2.1) | Interacción + papel + pizarra | Presencial | Construir la ficha del mundo entre cuatro personas | Ficha del mundo | No produce artefacto duradero sin acta |
 | **Debate / mesa redonda** (adaptación) | Voz + contradicción | Sala / streaming | Confrontar a Burry con Wood sobre precio vs. tecnología | D5 | Riesgo de convertirlo en espectáculo |
@@ -110,7 +110,7 @@ Un mismo medio admite varios formatos; un mismo modo aparece en varios medios. L
 | 3 | **«Si el relato se rompe»** | Pódcast de 5 min (2.9) con transcripción | Ciudadanía y economías emergentes | Escala humana, voces de Marks/Dalio/Wood, caso jul 2026 | D3, D5 |
 | 4 (opcional) | **«Cómo lo medimos»** | Blog o notebook (2.6 / 2.3) | Estudiantes y futuros colaboradores | Reproducibilidad: `monitor.py`, diccionario de variables, límites | Todas |
 
-**Descartadas por redundancia**: video abstract (repite la infografía), presentación en vivo (la expone el equipo, no es pieza), publicación social (es aviso, no explicación), informe extenso (lo absorbe la hoja + el SOTA).
+**Descartadas por redundancia**: video abstract (repite la infografía), presentación en vivo (la expone quien presenta, no es pieza), publicación social (es aviso, no explicación), informe extenso (lo absorbe la hoja + el SOTA).
 
 ---
 

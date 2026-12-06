@@ -4,7 +4,7 @@ Proyecto de la asignatura **Comunicación en Ciencia de Datos** (Universidad de 
 
 ## Consigna
 
-La tarea original está en [`consigna/ejercicio_un_hallazgo_un_mundo_transmedia_aula.pdf`](consigna/ejercicio_un_hallazgo_un_mundo_transmedia_aula.pdf): diseñar un sistema de **tres piezas autónomas** a partir de una ficha del mundo, con una hoja por equipo. **No hay que producir las piezas: se diseñan en papel.**
+La tarea original está en [`consigna/ejercicio_un_hallazgo_un_mundo_transmedia_aula.pdf`](consigna/ejercicio_un_hallazgo_un_mundo_transmedia_aula.pdf): diseñar un sistema de **tres piezas autónomas** a partir de una ficha del mundo, con una hoja de trabajo individual. **No hay que producir las piezas: se diseñan en papel.**
 
 ## Decisión de contenido
 
@@ -15,13 +15,13 @@ Medios elegidos: **Audiovisual** (video explicativo de 2–3 min), **Audio** (p�
 | Ruta | Contenido |
 |---|---|
 | `consigna/` | PDF original de la tarea |
-| `documentos/HOJA_DE_ENTREGA.md` | Hoja del equipo: mundo, dato canónico, tres fichas, mapa y controles |
+| `documentos/HOJA_DE_ENTREGA.md` | Hoja individual: mundo, dato canónico, tres fichas, mapa y controles |
 | `documentos/ESTADO_DEL_ARTE.md` | Estado del arte v2, reorientado a las tres piezas (D1–D5 como capas de evidencia) |
 | `documentos/MEDIOS_POSIBLES.md` | Tipología completa de medios y criterios de elección |
 | `documentos/OPINIONES_EXPERTOS.md` | Declaraciones fechadas de Burry, Dalio, Marks, Wood, Huang y otros |
 | `documentos/CIENCIA_DE_DATOS.md` | Diccionario de variables, métricas y métodos reproducibles |
 | `documentos/LITERATURA_CIENTIFICA.md` | Literatura académica seleccionada por rigor |
-| `REPARTO_DE_TRABAJO.md` | Roles de los cuatro integrantes y entregables |
+| `PLAN_DE_TRABAJO_INDIVIDUAL.md` | Plan de una sola autora: cuatro sesiones, tres piezas y autorevisión |
 | `fuentes/` | Nueve fuentes primarias archivadas con procedencia (BCE, FMI, BIS, FSB, AIE, NBER) |
 | `mercados/` | Monitor reproducible con datos públicos de FRED |
 | `versiones/` | Plan SOTA y versión 1 del informe (trazabilidad) |

@@ -2,7 +2,7 @@
 
 ## Un hallazgo, un mundo transmedia — Producto: *La apuesta de la IA y el ahorro de todos*
 
-**Equipo:** ____________________________________  **Materiales:** papel, lápiz y pizarra  **Producto:** una hoja por equipo
+**Nombre:** ____________________________________  **Materiales:** papel, lápiz y pizarra  **Producto:** una hoja de trabajo individual
 
 **Medios elegidos:** Audiovisual (video explicativo) · Audio (pódcast de datos) · Distribución (hilo social) · Sistema (coordinación)
 
@@ -18,7 +18,7 @@ En 2026 la inversión en IA sostiene el crecimiento global, pero las valoracione
 
 ## Ficha del mundo
 
-| Campo | Respuesta del equipo |
+| Campo | Respuesta |
 |---|---|
 | **Mundo (una frase)** | La financiación de la IA se ha vuelto una apuesta sistémica: un ciclo de inversión sin precedentes, concentrado en unas pocas empresas, que ya forma parte del ahorro de fondos y pensiones y puede revalorizarse de golpe en un entorno geoeconómico frágil. |
 | **Dato canónico** | 5,5 billones de USD de capex acumulado de grandes tecnológicas EE. UU. **proyectado** hasta 2030. |
@@ -115,9 +115,9 @@ En 2026 la inversión en IA sostiene el crecimiento global, pero las valoracione
 3. **¿Qué pieza sobra?** El hilo social, si se pone a explicar la estructura —repite al video—.
 4. **¿Cuál falta?** Un dashboard para supervisores (concentración y spreads), descartado por la decisión de medios. Declararlo en la exposición.
 
-## Reparto en el equipo de 4
+## Organización del trabajo individual
 
-Tres personas, una pieza cada una; la cuarta edita (verifica que no haya redundancia, que la fuente esté en las tres y que «proyectado» aparezca siempre) y expone.
+Una sola persona diseña las tres piezas y expone. En la sesión 3 se hace la autorevisión: comprobar que no haya redundancia, que la fuente esté en las tres y que «proyectado» aparezca siempre. Detalle en `PLAN_DE_TRABAJO_INDIVIDUAL.md`.
 
 ## Controles
 
