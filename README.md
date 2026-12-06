@@ -18,6 +18,7 @@ Medios elegidos: **Audiovisual** (video explicativo de 2–3 min), **Audio** (p�
 | `documentos/HOJA_DE_ENTREGA.md` | Hoja individual: mundo, dato canónico, tres fichas, mapa y controles |
 | `documentos/INVESTIGACION_VIDEOS_PLATAFORMAS.md` | Investigación de productos similares en YouTube, Instagram, Facebook y X |
 | `documentos/BANCOS_Y_DATOS_SIN_TECNICISMOS.md` | Bancos, porcentajes verificables y glosario en lenguaje corriente |
+| `documentos/EMPLEO_Y_ECONOMIA_IA.md` | Empleo, ramificación de data centers, economistas y auditoría con Sherlock |
 | `documentos/GUIA_PARA_GUIONES.md` | Guía de diseño de guiones — Parte 1: video |
 | `documentos/PIEZA_1_VIDEO_GUION.md` | Guion y storyboard del video (borrador) |
 | `documentos/ESTADO_DEL_ARTE.md` | Estado del arte v2, reorientado a las tres piezas (D1–D5 como capas de evidencia) |
