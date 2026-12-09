@@ -15,6 +15,16 @@
 
 **Escritura sin abreviar:** 5,5 billones = **5.500.000.000.000 dólares** (55 seguido de **11 ceros**). En español se dice «cinco billones quinientos mil millones». Ojo: en inglés «5.5 B» significa 5.500.000.000 (solo 8 ceros) y **no** es este dato; usa siempre «5,5 billones» o el número completo.
 
+## 1bis. Alcance geográfico (no confundir fuente con territorio)
+
+Que el dato esté publicado por el Banco Central Europeo **no significa que sea un cálculo europeo**. El informe cita estudios de otros. Alcance real de cada dato:
+
+- **Estados Unidos / global**: el dato canónico de 5,5 billones (el BCE dice literalmente «capital expenditure by **US big tech firms**»), los 9 billones del NBER, los ~600 000 M USD de deuda, el 12 % del índice de bonos USD, las 7 empresas, el 23 % de gestores, las 42 empresas del S&P 500 y el caso Situational Awareness.
+- **Zona euro**: el 16–26 % de las acciones de inversores no bancos de la zona euro (BCE §4.1), los ~75 000 M € de préstamos de bancos de la zona euro y el 1,1 % de sus exposiciones a empresas.
+- **España**: los 4 500 M € en Nvidia de inversores españoles.
+
+**Advertencia del propio BCE**: el texto dice «although estimates vary widely» —la estimación puede variar mucho—. El 5,5 billones es un cálculo de terceros citado por el BCE, no una previsión oficial del BCE ni una cifra cerrada.
+
 ## 2. Datos complementarios (todos citados)
 
 | # | Dato | Fuente | En lenguaje corriente |

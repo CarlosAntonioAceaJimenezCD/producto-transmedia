@@ -22,6 +22,16 @@ No se trata de decir que la inteligencia artificial es mala. Se trata de contar 
 
 ---
 
+## 2bis. De quién es cada número
+
+Que lo publique el Banco Central Europeo **no significa que sea un número de Europa**. El banco recoge cálculos hechos por otros. Así se reparte:
+
+- **Números de Estados Unidos o de todo el mundo**: los 5,5 billones (el informe dice «de grandes empresas tecnológicas de EE. UU.»), los 9 billones, los 600 000 millones de deuda, el 12 % de bonos, las siete empresas, el 23 % de gestores y el caso del fondo que perdió tres cuartas partes.
+- **Números de Europa (zona euro)**: el 16–26 % de acciones en fondos y pensiones, los 75 000 millones de euros prestados por bancos europeos y el 1,1 % de sus préstamos a empresas.
+- **Número de España**: los 4 500 millones de euros en Nvidia de inversores españoles.
+
+Además, el propio informe avisa de que el cálculo de los 5,5 billones **puede variar mucho**. No es una cifra cerrada ni una predicción oficial del Banco Central Europeo.
+
 ## 3. Los demás números, uno por uno
 
 ### 3.1 Cuánto hay metido en fondos y pensiones
