@@ -13,6 +13,8 @@
 | En corto | «Es el presupuesto de la obra hasta 2030, no el dinero ya gastado.» |
 | URL | https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html |
 
+**Escritura sin abreviar:** 5,5 billones = **5.500.000.000.000 dólares** (55 seguido de **11 ceros**). En español se dice «cinco billones quinientos mil millones». Ojo: en inglés «5.5 B» significa 5.500.000.000 (solo 8 ceros) y **no** es este dato; usa siempre «5,5 billones» o el número completo.
+
 ## 2. Datos complementarios (todos citados)
 
 | # | Dato | Fuente | En lenguaje corriente |

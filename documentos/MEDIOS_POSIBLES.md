@@ -21,10 +21,10 @@ Un mismo medio admite varios formatos; un mismo modo aparece en varios medios. L
 
 | Medio y formato | Modo | Soporte | Aporte único posible (tema) | Dimensión | Riesgo |
 |---|---|---|---|---|---|
-| **Nota** (2.2) | Palabra + dato | Papel / pantalla | Cifra canónica + fuente en 150 palabras: 5,5 B proyectados | D1 | Ruido; poca contextualización |
+| **Nota** (2.2) | Palabra + dato | Papel / pantalla | Cifra canónica + fuente en 150 palabras: 5,5 billones proyectados | D1 | Ruido; poca contextualización |
 | **Correo** (2.2) | Palabra + captura + enlace | Pantalla | Aviso al partícipe: «tu fondo tiene exposición»; conduce al producto completo | D3 | No admite interactividad; la cifra circula sin fuente |
 | **Informe / artículo** (2.3) | Palabra + tablas + método | Papel / PDF / web | Argumento completo con datos, método, resultados, límites y código | D1–D5 | No se lee; el mensaje se pierde en el detalle |
-| **Blog** (2.6) | Palabra + voz propia + código | Web | 300–600 palabras: «¿quién paga si el 5,5 B no rinde?» | D1, D3 | Simplificar de más; omitir límites |
+| **Blog** (2.6) | Palabra + voz propia + código | Web | 300–600 palabras: «¿quién paga si el 5,5 billones no rinde?» | D1, D3 | Simplificar de más; omitir límites |
 | **Portafolio** (2.8) | Conjunto organizado | Web | Tres a cinco casos: problema, dato, decisión; vehículo de evidencia | Todas | Acumular piezas sin criterio |
 | **Boletín / newsletter** (adaptación de 2.2) | Palabra + enlaces | Correo | Seguimiento periódico del monitor de mercado | D5 | Frecuencia sin contenido nuevo |
 
@@ -105,7 +105,7 @@ Un mismo medio admite varios formatos; un mismo modo aparece en varios medios. L
 
 | # | Pieza | Medio | Audiencia | Aporte único | Dimensión |
 |---|---|---|---|---|---|
-| 1 | **«El ahorro ya está dentro»** | Infografía (2.5) en papel + portal | Partícipes de fondos y pensiones | Traduce 16–26 % y 5,5 B a dinero personal | D1, D3 |
+| 1 | **«El ahorro ya está dentro»** | Infografía (2.5) en papel + portal | Partícipes de fondos y pensiones | Traduce 16–26 % y 5,5 billones a dinero personal | D1, D3 |
 | 2 | **«El mapa de la concentración»** | Dashboard (2.4) + notas | Reguladores y supervisores | Puntos de ruptura: 7 emisores, proveedores, spreads, reembolsos | D2, D4 |
 | 3 | **«Si el relato se rompe»** | Pódcast de 5 min (2.9) con transcripción | Ciudadanía y economías emergentes | Escala humana, voces de Marks/Dalio/Wood, caso jul 2026 | D3, D5 |
 | 4 (opcional) | **«Cómo lo medimos»** | Blog o notebook (2.6 / 2.3) | Estudiantes y futuros colaboradores | Reproducibilidad: `monitor.py`, diccionario de variables, límites | Todas |

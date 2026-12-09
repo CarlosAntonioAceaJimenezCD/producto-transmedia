@@ -109,7 +109,7 @@
 
 ## SISTEMA (cómo se coordinan las tres piezas)
 
-- Las tres comparten el mismo número canónico (5,5 B proyectados) y la misma fuente (BCE, Box 3).
+- Las tres comparten el mismo número canónico (5,5 billones proyectados) y la misma fuente (BCE, Box 3).
 - Cada una tiene un punto de entrada distinto: ciudadanía (video), ahorristas (pódcast), profesionales (hilo).
 - El video da la estructura; el pódcast da las voces y el límite; el hilo da la trazabilidad.
 - El short de 60 s sale del video, no es una cuarta pieza.

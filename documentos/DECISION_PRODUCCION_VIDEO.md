@@ -24,7 +24,7 @@ No se elige *talking head* (cámara y presencia), ni documental con entrevistas 
 | Etiqueta | «PROYECTADO hasta 2030» junto al 5,5 billones, siempre |
 | Música | Opcional, volumen bajo; nunca tapa la voz ni los subtítulos |
 | Título de distribución | **«¿Quién paga si la IA no rinde?»** (pregunta, no predicción) |
-| Miniatura | Número «5,5 B» + etiqueta «PROYECTADO» + rostro ninguno |
+| Miniatura | Número «5,5 billones» + etiqueta «PROYECTADO» + rostro ninguno |
 | Accesibilidad | Subtítulos, transcripción y lenguaje claro |
 
 ## 3. Estructura de los seis bloques (el texto definitivo lo escribe el autor)
@@ -71,4 +71,4 @@ Se descarta la tabla y el gráfico de pie: no aportan aquí.
 
 - El video es la **pieza 1** y entry point para ciudadanía y estudiantes.
 - No explica las voces de los inversores (pieza 2, pódcast) ni la trazabilidad de la fuente (pieza 3, hilo).
-- Comparte con las otras dos la biblia: 5,5 B proyectados, BCE Box 3 y la pregunta abierta.
+- Comparte con las otras dos la biblia: 5,5 billones proyectados, BCE Box 3 y la pregunta abierta.

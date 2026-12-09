@@ -67,7 +67,7 @@ Usar la `tabla_graficos.md` que ya está en `Descargas/Telegram Desktop`:
 | Si quieres ver… | Gráfico | Aplicación aquí |
 |---|---|---|
 | Cambio en el tiempo | **Línea** | Evolución del ratio Nasdaq/S&P y del VIX |
-| Comparar magnitudes | **Barra** | Capex de 7 hyperscalers; 5,5 B vs. 9 B (distinto alcance) |
+| Comparar magnitudes | **Barra** | Capex de 7 hyperscalers; 5,5 billones vs. 9 B (distinto alcance) |
 | Reparto de un total | **Pie/dona** | Composición de la financiación (caja, deuda, arrendamientos, SPV) — solo si hay datos |
 | Distribución | **Histograma** | Distribución de retornos diarios del Nasdaq |
 | Relación entre variables | **Dispersión** | `apalancamiento` vs. `drawdown` por fondo |
@@ -84,7 +84,7 @@ Regla de oro de la asignatura aplicada a gráficos: **si dos gráficos dicen lo 
 
 ## Paso 6 — Ética y límites
 
-- Distinguir **hecho**, **pronóstico**, **percepción** y **opinión**. Ejemplo: 5,5 B es pronóstico; 16–26 % es medición; 23 % es percepción de gestores.
+- Distinguir **hecho**, **pronóstico**, **percepción** y **opinión**. Ejemplo: 5,5 billones es pronóstico; 16–26 % es medición; 23 % es percepción de gestores.
 - No presentar el escenario de quiebra como predicción: el BCE describe condiciones, no desenlaces.
 - No atribuir causas a noticias sin cita.
 - No dar recomendaciones de inversión; el producto es comunicación de datos, no análisis financiero.
@@ -98,7 +98,7 @@ Regla de oro de la asignatura aplicada a gráficos: **si dos gráficos dicen lo 
 | 2. Dashboard para supervisores | ¿Dónde está el punto de ruptura? | HHI, `ratio_tech`, spreads | Línea + dispersión | BCE 2026, FSB 2026 |
 | 3. Pódcast para ciudadanía | ¿Cómo llega un shock a la economía real? | `drawdown`, correlación 0,97, caso Situational Awareness | Línea + narrativa | BCE 2026 notas 12 y 50 |
 
-**Biblia mínima:** todas las piezas usan el mismo dato canónico (5,5 B proyectados), la misma fuente (BCE Box 3) y la misma pregunta abierta (¿quién paga?). Cambia el corte, no la verdad.
+**Biblia mínima:** todas las piezas usan el mismo dato canónico (5,5 billones proyectados), la misma fuente (BCE Box 3) y la misma pregunta abierta (¿quién paga?). Cambia el corte, no la verdad.
 
 ## Ejemplo reproducible (pandas)
 
