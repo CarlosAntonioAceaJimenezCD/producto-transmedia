@@ -41,6 +41,7 @@ Medios elegidos: **Audiovisual** (video explicativo de 2–3 min), **Audio** (p�
 | `fuentes/` | Nueve fuentes primarias archivadas con procedencia (BCE, FMI, BIS, FSB, AIE, NBER) |
 | `mercados/` | Monitor reproducible con datos públicos de FRED |
 | `versiones/` | Plan SOTA y versión 1 del informe (trazabilidad) |
+| `entregable/FICHA_PIEZA_HILO.md` | Ficha de pieza del hilo, lista para convertir a PDF |
 
 ## Dato canónico
 
