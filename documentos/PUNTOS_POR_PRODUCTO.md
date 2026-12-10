@@ -65,7 +65,7 @@
 
 ## PRODUCTO 2 — Pódcast de 5 minutos
 
-**Audiencia**: partícipes de fondos y pensiones; trabajadores. **Aporte único**: las voces y la discusión, con nombre, fecha e interés de cada persona. **Formato**: audio con transcripción y notas con enlaces. **Fuente que debe sonar al final**: Banco Central Europeo.
+**Audiencia**: partícipes de fondos y pensiones; trabajadores. **Aporte único**: las voces y la discusión, con nombre, fecha e interés de cada persona. **Formato**: audio con **dos voces sintéticas identificadas** —un presentador que pregunta y una analista ficticia que responde citando fuentes—, transcripción y notas con enlaces. Nadie imita la voz de un experto real. **Fuente que debe sonar al final**: Banco Central Europeo.
 
 ### Puntos a tratar
 1. **Gancho**: una pensión, no un índice. ¿Qué tiene que ver mi ahorro con esta obra?
